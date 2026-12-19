@@ -1224,3 +1224,39 @@ h3 {
   object-position: center 35%;
   filter: none;
 }
+
+/* Welcome presentation and optional resource browsing */
+.welcome-section {
+  background: radial-gradient(ellipse at 85% 0%, #d8edff, transparent 55%), #f4f9ff;
+}
+.welcome-display {
+  max-width: 820px;
+  margin: 24px 0 0;
+  overflow: hidden;
+  border: 1px solid #a9cce5;
+  border-radius: 22px;
+  background: #0b2545;
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(11, 37, 69, .12);
+}
+.welcome-display img { display: block; width: 100%; height: clamp(180px, 32vw, 340px); object-fit: contain; }
+.welcome-display p { margin: 0; padding: 16px 20px; font-weight: 700; }
+.welcome-controls, .resource-slider-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+.welcome-controls button, .resource-slider-controls button {
+  padding: 10px 16px;
+  border: 1px solid #527695;
+  border-radius: 10px;
+  background: #fff;
+  color: #0b2545;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.welcome-controls button:first-child { background: #0b2545; color: #fff; }
+.resource-slider-controls { margin: 0 0 16px; }
+[data-resource-track] { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 16px; }
+[data-resource-track] > * { flex: 0 0 min(340px, 88%); min-width: 0; scroll-snap-align: start; }
+.welcome-controls button:focus-visible, .resource-slider-controls button:focus-visible, [data-resource-track]:focus-visible { outline: 3px solid #0e5aa7; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  [data-resource-track] { scroll-behavior: auto; }
+}
