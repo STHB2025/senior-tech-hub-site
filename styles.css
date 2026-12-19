@@ -1198,3 +1198,29 @@ h3 {
   filter: none;
   pointer-events: none;
 }
+
+/* Frame the full founder photograph without stretching or cutting it out. */
+.digital-confidence-figure > img:not(.portrait-brand-mark) {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: contain;
+  filter: none;
+}
+
+.founder-portrait-frame {
+  width: min(100%, 300px);
+  height: auto;
+  aspect-ratio: 4 / 5;
+  background: #242424;
+}
+
+.founder-portrait-frame > img:not(.portrait-brand-mark) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  filter: none;
+}
