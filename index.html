@@ -72,6 +72,24 @@
       </div>
     </section>
 
+    <section class="section welcome-section" aria-labelledby="welcome-heading" data-welcome>
+      <div class="section-intro">
+        <p class="eyebrow">Welcome to Senior Tech Hub</p>
+        <h2 id="welcome-heading">Technology should be easier to understand.</h2>
+        <p>Learn at your own pace. Ask questions. Practise together. Stay safer online.</p>
+      </div>
+      <div class="welcome-display">
+        <div data-slide><img src="images/senior-tech-hub/digital-confidence.webp" alt="An older learner practising digital skills with support" loading="lazy"><p>Build confidence with everyday digital tools.</p></div>
+        <div data-slide hidden><img src="images/tech-tips-africa/avoid-popups.webp" alt="A Tech Tips Africa smartphone learning guide" loading="lazy"><p>Explore simple guidance for phones and computers.</p></div>
+        <div data-slide hidden><img src="images/tech-tips-africa/before-you-click.webp" alt="A Tech Tips Africa online safety guide" loading="lazy"><p>Practise safer habits with patient support.</p></div>
+      </div>
+      <div class="welcome-controls">
+        <button type="button" data-play>Play introduction</button>
+        <button type="button" data-prev aria-label="Previous introduction slide">←</button>
+        <button type="button" data-next aria-label="Next introduction slide">→</button>
+        <span data-count aria-live="polite">1 / 3</span>
+      </div>
+    </section>
     <section class="section about-section" id="about">
       <div class="section-intro">
         <p class="eyebrow">About Senior Tech Hub</p>
@@ -170,7 +188,11 @@
           <a class="button primary-button tips-button" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7270209091711467521" target="_blank" rel="noopener noreferrer">Subscribe to Tech Tips Africa</a>
           </div>
         </div>
-        <div class="tips-preview-grid" aria-label="Tech Tips Africa topics">
+        <div class="resource-slider-controls">
+          <button type="button" data-resource-prev aria-label="Previous learning resource">← Previous</button>
+          <button type="button" data-resource-next aria-label="Next learning resource">Next →</button>
+        </div>
+        <div class="tips-preview-grid" data-resource-track tabindex="0" aria-label="Tech Tips Africa topics">
           <a class="tip-preview-card" href="https://lnkd.in/dZguzJSq" target="_blank" rel="noopener noreferrer">
             <img src="images/tech-tips-africa/avoid-popups.webp" alt="Tech Tips Africa guide about unwanted ads and pop-ups on smartphones" loading="lazy" decoding="async">
             <div class="tip-preview-copy"><span class="eyebrow">Smartphone Basics</span><h3>When your phone shows ads you never asked for</h3><p>See practical guidance for checking unexpected ads and pop-ups.</p><span class="topic-link">Read on LinkedIn <span aria-hidden="true">↗</span></span></div>
@@ -182,6 +204,14 @@
           <a class="tip-preview-card" href="https://www.linkedin.com/posts/senior-tech-hub_today-we-launched-a-new-senior-tech-hub-digital-activity-7479940187503112194-6z-A" target="_blank" rel="noopener noreferrer">
             <img src="images/tech-tips-africa/before-you-click.webp" alt="Tech Tips Africa reminder to pause and check before opening a link" loading="lazy" decoding="async">
             <div class="tip-preview-copy"><span class="eyebrow">Online Safety</span><h3>Family WhatsApp Money Safety Checklist</h3><p>Learn a simple way to check urgent money requests before acting.</p><span class="topic-link">Read on LinkedIn <span aria-hidden="true">↗</span></span></div>
+          </a>
+          <a class="tip-preview-card" href="#help">
+            <img class="computer-skills-art" src="images/tech-tips-africa/computer-skills.svg" alt="" aria-hidden="true" loading="lazy">
+            <div class="tip-preview-copy"><span class="eyebrow">Learning</span><h3>Explore digital skills</h3><p>See the everyday skills covered in our learning sessions.</p><span class="topic-link">Explore skills ↓</span></div>
+          </a>
+          <a class="tip-preview-card" href="#resources">
+            <img src="images/tech-tips-africa/before-you-click.webp" alt="" aria-hidden="true" loading="lazy">
+            <div class="tip-preview-copy"><span class="eyebrow">Digital resources</span><h3>Browse learning resources</h3><p>Find simple guides and tools for safer digital confidence.</p><span class="topic-link">Explore resources ↓</span></div>
           </a>
         </div>
       </div>
