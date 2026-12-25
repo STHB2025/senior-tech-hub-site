@@ -1260,3 +1260,43 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
   [data-resource-track] { scroll-behavior: auto; }
 }
+
+/* Keep the learning brand warm while giving its hero a more layered finish. */
+.hero {
+  background:
+    radial-gradient(ellipse at 83% 12%, rgba(70, 132, 192, .34), transparent 34%),
+    radial-gradient(ellipse at 12% 100%, rgba(242, 140, 40, .10), transparent 34%),
+    linear-gradient(132deg, rgba(11, 37, 69, .99), rgba(6, 24, 47, .96) 72%, #0b2d52);
+}
+
+.hero-card {
+  border: 1px solid rgba(184, 221, 255, .72);
+  background: linear-gradient(145deg, #fff 0%, #fbfdff 62%, #f3f8fc 100%);
+  box-shadow: 0 28px 64px rgba(2, 18, 38, .26), 0 4px 12px rgba(2, 18, 38, .12);
+}
+
+.hero-learning-visual {
+  display: grid;
+  place-items: center;
+  padding: 7px;
+  background: #06182f;
+  border-color: rgba(184, 221, 255, .9);
+}
+
+.hero-learning-photo {
+  height: clamp(230px, 28vw, 310px);
+  object-fit: contain;
+  object-position: center;
+}
+
+.learning-strip {
+  background:
+    radial-gradient(ellipse at 88% 0%, rgba(184, 221, 255, .24), transparent 42%),
+    linear-gradient(180deg, #f8fbff, #fff 72%);
+}
+
+#tips {
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(242, 140, 40, .08), transparent 30%),
+    linear-gradient(180deg, #f4f9ff, #fff 58%);
+}
